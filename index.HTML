@@ -1,0 +1,125 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WawEnak</title>
+</head>
+<body>
+
+    <header>
+        <h1><a href="#hero">Chef Renatta Moeloek</a></h1>
+        
+        <nav aria-label="Navigasi Utama Portofolio">
+            <ul>
+                <li><a href="#about">Tentang Chef</a></li>
+                <li><a href="#recipes">Resep Andalan</a></li>
+                <li><a href="#contact">Hubungi</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="hero" aria-label="Selamat datang di Portofolio Chef Renatta Moeloek">
+            <h2>Seni Kuliner Chef Profesional</h2>
+            <p>Jelajahi keahlian masakan Signature Dishes Chef Renata Moeloek.</p>
+        </section>
+
+        <section id="about" aria-labelledby="about-title">
+            <h2 id="about-title">Tentang Chef Renata Moeloek</h2>
+            
+            <figure>
+                <img src="renatamoeloek.jpg" alt="Foto close-up Chef Renata Moeloek." width="300">
+                <figcaption>Bersemangat dalam mengolah bahan lokal terbaik menjadi mahakarya.</figcaption>
+            </figure>
+            
+            <p>Chef Renata adalah Chef Renatta dikenal dengan pendekatan yang tegas dan berpegangan pada dasar-dasar teknik masakan Eropa klasik, yang dipadukan dengan pemahaman mendalam tentang rempah dan cita rasa Asia, khususnya Indonesia..</p>
+
+            <aside aria-label="Penghargaan dan Sorotan Karir">
+                <h3>Sorotan Karir</h3>
+                <ul>
+                    <li>Juri Kuliner Internasional</li>
+                    <li>Lulusan Le Cordon Bleu Paris</li>
+                    <li>Indonesia's Most Influential: The Tastemaker (2021)</li>
+                </ul>
+            </aside>
+        </section>
+        
+        <section id="recipes" aria-labelledby="recipes-title">
+            <h2 id="recipes-title">Resep Andalan (Signature Dishes)</h2>
+            
+            <div class="recipe-list">
+                
+                <article class="recipe-item">
+                    <h3>Ayam Goreng dengan Saus Khas Nusantara</h3>
+                    <img src="makanan.jpg" alt="Ayam Goreng dengan Saus Khas Nusantara." width="350">
+                    <p>ayam goreng fried chicken yang dipadukan dengan berbagai saus berbasis rempah Indonesia.</p>
+                </article>
+                
+                <article class="recipe-item">
+
+                    <h3>Resep Masakan</h3>
+                    <ul>
+                        <li> Sambal Jinten</li>
+                        <li>Sambal Ijo Daun Jeruk</li>
+                        <li>Sambal Bumbu Kalio</li>
+                        <li>Saus Krim Kunyit</li>
+                        <li>Tongseng Kambing (Kreasi Modern): Beliau pernah menyajikan Tongseng Kambing sebagai salah satu hidangan yang menunjukkan keahliannya dalam mengolah masakan lokal yang kaya rempah.</li>
+                        <li>Hidangan Khas Daerah: Dalam berbagai event dan proyek, ia juga pernah meracik ulang hidangan tradisional seperti Arsik Ikan (khas Batak) dan Gulai Domba dengan menggunakan teknik memasak profesional untuk mengangkat cita rasa dan kualitasnya.</li>
+                </ul>
+                </article>
+                
+            </div>
+        </section>
+        
+        <section id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Hubungi Kami</h2>
+            
+            <p>Untuk pemesanan acara atau kolaborasi, silakan isi formulir di bawah ini.</p>
+            
+            <form action="/submit-form" method="POST">
+                
+                <div>
+                    <label for="name">Nama Lengkap:</label>
+                    <input type="text" id="name" name="name">
+                </div>
+                
+                <div>
+                    <label for="email">Email Kontak:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <div>
+                    <label for="keperluan">Keperluan:</label>
+                    <select id="keperluan" name="keperluan" required>
+                        <option value="">-- Pilih Keperluan --</option>
+                        <option value="konsultasi">Konsultasi Menu</option>
+                        <option value="event">Pemesanan Event Khusus</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                    <label for="newsletter">Berlangganan waw.enak Resep Baru?</label>
+                </div>
+                
+                <div>
+                    <button type="submit">Kirim Permintaan 📨</button>
+                </div>
+            </form>
+            
+        </section>
+
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Chef Renata Moeloek. Hak Cipta Dilindungi. | Dibuat dengan semangat semantik.</p>
+        
+        <nav aria-label="Tautan Bantuan">
+            <a href="/privacy">Kebijakan Privasi</a> | 
+            <a href="/sitemap">Peta Situs</a>
+        </nav>
+    </footer>
+
+</body>
+</html>
